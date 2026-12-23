@@ -1,11 +1,6 @@
-# keegan-sucks/homebrew-tap
+# Flowstate for macOS
 
-Homebrew tap for my apps.
-
-## Flowstate
-
-A macOS menu-bar Pomodoro timer with a `spotify_player` focus soundtrack —
-see [keegan-sucks/flowstate-macos](https://github.com/keegan-sucks/flowstate-macos).
+[Flowstate](https://github.com/keegan-sucks/flowstate-macos) is an archived menu bar Pomodoro timer with an optional `spotify_player` soundtrack. This tap still points to the archived Mac release.
 
 ```bash
 brew install --cask keegan-sucks/tap/flowstate
